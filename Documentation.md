@@ -10,16 +10,16 @@ reduce redundancy in
 principle, Mutalyzer can check descriptions of sequence variants detected in
 other organisms, provided that the standard HGVS nomenclature is applied.
 
-[Mutalyzer 2 flow](MutalyzerFlow)
+Quick overview of [Mutalyzer 2 flow](Mutalyzer-Flow).
 
 ## Help using Mutalyzer 2 functionalities
 
-[Name Checker](NameChecker) checks complete sequence variant descriptions
+[Name Checker](Name-Checker) checks complete sequence variant descriptions
 
-[Syntax Checker](SyntaxChecker) only checks the syntax of the complete sequence
+[Syntax Checker](Syntax-Checker) only checks the syntax of the complete sequence
 variant description
 
-[Position Converter](PositionConverter) converts chromosomal positions to
+[Position Converter](Position-Converter) converts chromosomal positions to
 transcript orientated positions and vice versa.
 
 [SNP Converter](Snp-Converter) converts a dbSNP rsId to HGVS notation.
