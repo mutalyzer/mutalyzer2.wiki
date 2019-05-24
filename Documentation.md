@@ -22,40 +22,40 @@ variant description
 [Position Converter](PositionConverter) converts chromosomal positions to
 transcript orientated positions and vice versa.
 
-[SNP Converter](SnpConverter) converts a dbSNP rsId to HGVS notation.
+[SNP Converter](Snp-Converter) converts a dbSNP rsId to HGVS notation.
 
-[Name Generator](NameGenerator) helps to generate complete sequence variant
+[Name Generator](Name-Generator) helps to generate complete sequence variant
 descriptions
 
-[Description Extractor](DescriptionExtractor) helps to generate the HGVS
+[Description Extractor](Description-Extractor) helps to generate the HGVS
 variant description from a reference sequence and an observed sequence.
 
-[Reference File Loader](ReferenceLoader) allows you to load and use your own
+[Reference File Loader](Reference-Loader) allows you to load and use your own
 reference sequence.
 
-[Batch Checkers](BatchCheckers) are interfaces that accept a list of inputs.
+[Batch Checkers](Batch-Checkers) are interfaces that accept a list of inputs.
 These interfaces can be used for large quantities of checks.
 
-[Web services](WebServices) provide programmatic access to Mutalyzer 2
+[Web services](Web-Services) provide programmatic access to Mutalyzer 2
 functionality via SOAP.
 
 
 ## Introduction to
 
-[Variant Descriptions](VariantDescriptions)
+[Variant Descriptions](Variant-Descriptions)
 
-[Reference Sequences](ReferenceSequences)
+[Reference Sequences](Reference-Sequences)
 
-[Mutalyzer and gene variant databases](MutalyzerLsdb) (*including Tips for
+[Mutalyzer and gene variant databases](Mutalyzer-Lsdb) (*including Tips for
 curators*)
 
-[Mutalyzer and other organisms](OtherOrganisms)
+[Mutalyzer and other organisms](Other-Organisms)
 
-[Standard human sequence variant nomenclature in EBNF format](FormalizedNomenclature)
+[Standard human sequence variant nomenclature in EBNF format](Formalized-Nomenclature)
 
 
 ## Using Mutalyzer
-[Mutalyzer Exercise](MutalyzerExercise)
+[Mutalyzer Exercise](Mutalyzer-Exercise)
 
 ## Citing Mutalyzer
 When you use Mutalyzer, please cite this paper:
@@ -112,6 +112,6 @@ fixes, unit tests, documentation updates, or anything els you may come up with.
 
 ----
 
- - [Disclaimer](MutalyzerDisclaimer)
- - [External Links](ExternalLinks)
- - [Mutalyzer 1.0.4](MutalyzerOld) has been discontinued.
+ - [Disclaimer](Mutalyzer-Disclaimer)
+ - [External Links](External-Links)
+ - [Mutalyzer 1.0.4](Mutalyzer-Old) has been discontinued.
