@@ -1,4 +1,3 @@
-
 # Reference File Loader Help
 Most gene variant databases will use RefSeqGene or RefSeq transcript records as
 [reference sequences](Reference-Sequences).
@@ -31,10 +30,10 @@ can be found (e.g. !http://MyServer/U14680modified.gb) and press the submit
 button.
 
 ### Retrieve part of the reference genome for a ([HGNC](http://www.genenames.org/)) gene symbol
-This option retrieves part of the chromosomal reference sequence from the 
+This option retrieves part of the chromosomal reference sequence from the
 genome build used by Entrez Gene for the gene and organism specified. The
 organism name should not contain any spaces (e.g., use homo_sapiens, human or
-man). Please note that the genome build used may change without notification! 
+man). Please note that the genome build used may change without notification!
 For other builds, use option 4 below.
 
 **Input:**
@@ -45,7 +44,10 @@ For other builds, use option 4 below.
 
 ### Retrieve a range of a chromosome
 
-Use of NC_accession numbers without version number will result in retrieval of the latest version from Entrez Nucleotide.  Select the reverse orientation if you wish to retrieve genomic sequences comparable to the corresponding RefSeq Gene records for genes encoded by the reverse strand.
+Use of NC_accession numbers without version number will result in retrieval of
+the latest version from Entrez Nucleotide.  Select the reverse orientation if
+you wish to retrieve genomic sequences comparable to the corresponding RefSeq
+Gene records for genes encoded by the reverse strand.
 
 **Input:**
 - _Chromosome Accession Number_: NC_000011.9
