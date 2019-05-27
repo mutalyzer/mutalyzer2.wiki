@@ -28,7 +28,7 @@ positions to transcript orientated positions and vice versa.
 [SNP Converter exercise](Snp-Converter-Exercise) How to convert a dbSNP rsId to HGVS
 notation.
 
-### High-throughput and programmatic functionality:
+### High-throughput and programmatic functionality
 [Batch Checkers exercise](Batch-Checkers-Exercise) How to perform large quantities of
 checks using list of inputs.
 
