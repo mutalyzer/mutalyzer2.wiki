@@ -1,44 +1,40 @@
-## Mutalyzer Exercises
-
 ### Before you start
 For this exercise, it is most convenient to right-click
 [this link](https://mutalyzer.nl/) and open a separate window for Mutalyzer.
 The exercise will use different Mutalyzer functionalities.
 
 ### The basics:
-[Description Extractor exercise](ExDescriptionextractor) How to generate the
+[Description Extractor exercise](Variant-Description-Extractor-exercise) How to generate the
 HGVS variant description from a reference sequence and an observed sequence.
 
-[Name Generator exercise](ExNamegenerator) How to generate complete sequence
+[Name Generator exercise](Name-generator-exercise) How to generate complete sequence
 variant descriptions
 
-
 ### The checkers:
-[Name Checker exercise](ExNamechecker) How to check complete sequence variant
+[Name Checker exercise](Name-checker-exercise) How to check complete sequence variant
 descriptions
 
-[Syntax Checker exercise](ExSyntaxchecker) How to check the syntax of the
+[Syntax Checker exercise](Syntax-checker-exercise) How to check the syntax of the
 complete sequence variant description
 
-
 ### Custom reference sequences:
-[Reference File Loader exercise](ExReferenceloader) How to load and use your own
+[Reference File Loader exercise](Reference-loader-exercise) How to load and use your own
 reference sequence
 
 
 ### Conversions:
-[Position Converter exercise](ExPositionconverter) How to convert chromosomal
+[Position Converter exercise](Position-converter-exercise) How to convert chromosomal
 positions to transcript orientated positions and vice versa.
 
-[SNP Converter exercise](ExSnpconverter) How to convert a dbSNP rsId to HGVS
+[SNP Converter exercise](Snp-converter-exercise) How to convert a dbSNP rsId to HGVS
 notation.
 
 
 ### High-throughput and programmatic functionality:
-[Batch Checkers exercise](ExBatchcheckers) How to perform large quantities of
+[Batch Checkers exercise](Batch-checkers-exercise) How to perform large quantities of
 checks using list of inputs.
 
-[Web services exercise](ExWebservices) How to programmatically access Mutalyzer
+[Web services exercise](Webservices-exercise) How to programmatically access Mutalyzer
 2 functionality via SOAP.
 
 
