@@ -1,4 +1,4 @@
-Position numbering scheme (Sequence Type)
+# Position numbering scheme (Sequence Type)
 
 The [standard human sequence variant nomenclature](https://varnomen.hgvs.org/)
 uses different position numbering schemes to describe variants relative to the
