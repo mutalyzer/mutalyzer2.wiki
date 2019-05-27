@@ -2,7 +2,7 @@
 The following Mutalyzer tools work for all organisms:
 - [Name Checker](Name-Checker),
 - [Syntax Checker](Syntax-Checker),
-- [Name Generator](NameGenerator),
+- [Name Generator](Name-Generator),
 - [Description Extractor](Description-Extractor),
 - [Reference File Loader](Reference-Loader),
 - and the batch checker versions of these tools.
@@ -13,7 +13,7 @@ translate an open reading frame into a protein sequence. Please note that all
 variants will be described according to the HGVS
 [standard human sequence variation nomenclature](https://varnomen.hgvs.org/).
 When trying to retrieve genomic reference sequences using gene symbols with the
-[Reference File Loader](ReferenceLoader) or when specifying a particular gene
+[Reference File Loader](Reference-Loader) or when specifying a particular gene
 in a genomic reference sequence, the gene symbol should be similar to that used
 in the (genome) sequence annotation.
 
