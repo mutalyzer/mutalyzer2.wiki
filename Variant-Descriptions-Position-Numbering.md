@@ -141,7 +141,7 @@ same genomic sequence. *Please note that the suffix -u and +d in intergenic*
 *region position numbering below the transcripts are not part of current HGVS*
 *nomenclature and are shown for demonstration purposes only.*
 
-[[Image(PosNum.png)]]
+[[images/PosNum.png|Position Numbering]]
 
 The current Coding DNA position numbering scheme of the
 [standard human sequence variant nomenclature](https://varnomen.hgvs.org/)
