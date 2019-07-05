@@ -48,7 +48,7 @@ position `170-3` in the description `NG_012337.1(SDHD_v001):c.170-3del`.
 ## Remarks
 
 Please note that Mutalyzer has no knowledge of exon names, it simply interprets
-an exon or an intron number as an ordinal. So "exon 1b" or names like this are
+an exon- or intron number as an ordinal. So "exon 1b" or names like this are
 not supported, this may give unexpected results, especially for transcripts for
 which an exon was added at some point.
 
