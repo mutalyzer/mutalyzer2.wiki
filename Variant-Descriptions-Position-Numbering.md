@@ -188,3 +188,10 @@ nucleotide of the last exon.
 In the picture above, the last nucleotide of the genomic sequence, g.1470,
 corresponds to c.*410+d120 for the protein-encoding transcript and n.747+d120
 for the non-coding transcript, respectively.
+
+## Deprecated numbering schemes
+
+The current version of Mutalyzer supports deprecated (non-HGVS) notations for
+exon positions and exon ranges using exon numbers and positions in introns.
+More information can be found
+[here](Deprecated-exon--and-intron-position-notations).
