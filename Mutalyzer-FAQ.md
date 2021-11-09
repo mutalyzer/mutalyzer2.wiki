@@ -4,10 +4,8 @@
 
 Mutalyzer is described in:
 
-Wildeman M, van Ophuizen E, den Dunnen JT, Taschner PE. Improving sequence
-variant descriptions in mutation databases and literature using the MUTALYZER
-sequence variation nomenclature checker.
-[Hum Mutat 29:6-13 (2008)](http://www.ncbi.nlm.nih.gov/entrez/utils/fref.fcgi?PrId=3058?AbstractPlus-def?18000842?pubmed?http://dx.doi.org/10.1002/humu.20654)[(PMID: 18000842)](http://www.ncbi.nlm.nih.gov/pubmed/18000842?).
+Lefter M et al. Mutalyzer 2: Next Generation HGVS Nomenclature
+Checker. [Bioinformatics (2021)](https://academic.oup.com/bioinformatics/article/37/18/2811/6128506).
 
 ### What does the Mutalyzer Name Checker do?
 
